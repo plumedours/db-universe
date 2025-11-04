@@ -8,17 +8,14 @@ import { useLang, useI18n } from "../i18n";
 function formatKiValue(raw) {
   if (!raw) return "";
   const s = String(raw).trim();
-
-  // Essaye d'extraire un nombre (en enlevant . , _ espaces)
   const numericOnly = s.replace(/[._,\s]/g, "");
   if (/^\d+$/.test(numericOnly)) {
     try {
       return new Intl.NumberFormat().format(Number(numericOnly));
     } catch {
-      return s; // fallback
+      return s;
     }
   }
-  // Pas purement numérique (ex: "90 Septillion") -> affiche tel quel
   return s;
 }
 
@@ -44,7 +41,7 @@ const CharacterDetail = () => {
       }
     };
     fetchCharacter();
-  }, [id, lang]);
+  }, [id, lang]); // ne pas inclure t ici
 
   const kiDisplay = useMemo(() => formatKiValue(character?.ki), [character]);
   const maxKiDisplay = useMemo(
@@ -53,8 +50,38 @@ const CharacterDetail = () => {
   );
   const planetName = character?.originPlanet?.name || "";
 
-  if (loading)
-    return <Loading text={t("loading_label")} />;
+  /** 🔗 Fonction de partage */
+  const handleShare = async () => {
+    if (!character) return;
+    const shareUrl = window.location.href;
+    const title = `Dragon Ball Universe — ${character.name}`;
+    const text =
+      lang === "fr"
+        ? `Découvrez la fiche de ${character.name} sur Dragon Ball Universe :`
+        : `Discover ${character.name}'s profile on Dragon Ball Universe:`;
+
+    if (navigator.share) {
+      try {
+        await navigator.share({ title, text, url: shareUrl });
+      } catch (err) {
+        console.warn("Share canceled or failed:", err);
+      }
+    } else {
+      // fallback: copie du lien
+      try {
+        await navigator.clipboard.writeText(shareUrl);
+        alert(
+          lang === "fr"
+            ? "Lien copié dans le presse-papiers ✅"
+            : "Link copied to clipboard ✅"
+        );
+      } catch {
+        alert(shareUrl);
+      }
+    }
+  };
+
+  if (loading) return <Loading text={t("loading_label") || "Chargement..."} />;
   if (error)
     return <div className="text-center py-16 text-db-red text-xl">{error}</div>;
   if (!character) return null;
@@ -132,7 +159,6 @@ const CharacterDetail = () => {
               )}
 
               <div className="grid grid-cols-2 gap-4">
-                {/* KI (Power Level approximatif) */}
                 {!!kiDisplay && (
                   <div className="bg-background-darker rounded-lg p-4 text-center">
                     <div className="text-2xl font-orbitron text-db-orange">
@@ -144,7 +170,6 @@ const CharacterDetail = () => {
                   </div>
                 )}
 
-                {/* Max KI */}
                 {!!maxKiDisplay && (
                   <div className="bg-background-darker rounded-lg p-4 text-center">
                     <div className="text-2xl font-orbitron text-db-orange">
@@ -156,7 +181,6 @@ const CharacterDetail = () => {
                   </div>
                 )}
 
-                {/* Planète d'origine */}
                 {!!planetName && (
                   <div className="bg-background-darker rounded-lg p-4 text-center col-span-2">
                     <div className="text-lg font-orbitron text-db-blue">
@@ -169,7 +193,6 @@ const CharacterDetail = () => {
                 )}
               </div>
 
-              {/* Techniques: seulement si présentes dans ton JSON (sinon masqué) */}
               {Array.isArray(character.techniques) &&
                 character.techniques.length > 0 && (
                   <div>
@@ -191,8 +214,9 @@ const CharacterDetail = () => {
             </div>
 
             <div className="flex gap-4 pt-4">
-              {/* <Button variant="primary">{t("addToFav") || "Ajouter aux favoris"}</Button> */}
-              <Button variant="ghost">{t("share") || "Partager"}</Button>
+              <Button variant="ghost" onClick={handleShare}>
+                {t("share") || "Partager"}
+              </Button>
             </div>
           </div>
         </div>
