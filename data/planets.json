@@ -1,0 +1,277 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": {
+        "fr": "Namek",
+        "en": "Namek"
+      },
+      "isDestroyed": true,
+      "description": {
+        "fr": "Planète natale des Namekiens. Scène d'importantes batailles et de l'obtention des Dragon Balls de Namek.",
+        "en": "Home planet of the Namekians. Setting of important battles and the obtaining of the Namekian Dragon Balls."
+      },
+      "image": "https://dragonball-api.com/planetas/Namek_U7.webp"
+    },
+    {
+      "id": 2,
+      "name": {
+        "fr": "Terre",
+        "en": "Earth"
+      },
+      "isDestroyed": false,
+      "description": {
+        "fr": "La Terre, également appelée Monde du Dragon (Dragon World), est la planète principale où se déroule la série Dragon Ball. Elle se trouve dans le Système Solaire de la Voie Lactée des Galaxies du Nord de l'Univers 7, lieu supervisé par le Kaio du Nord, et a son équivalent dans l'Univers 6. Le foyer des Terriens et des Guerriers Z. Elle a été attaquée à plusieurs reprises par des ennemis puissants.",
+        "en": "Earth, also called Dragon World, is the main planet where the Dragon Ball series takes place. It is located in the Solar System of the Milky Way of the Northern Galaxies of Universe 7, a place supervised by the North Kaio, and has its equivalent in Universe 6. The home of Earthlings and the Z Fighters. It has been attacked on several occasions by powerful enemies."
+      },
+      "image": "https://dragonball-api.com/planetas/Tierra_Dragon_Ball_Z.webp"
+    },
+    {
+      "id": 3,
+      "name": {
+        "fr": "Vegeta",
+        "en": "Vegeta"
+      },
+      "isDestroyed": true,
+      "description": {
+        "fr": "La planète Vegeta, connue sous le nom de planète Plant avant la fin de la Guerre Saiyan-Tsufruienne en l'an 730, est une planète rocheuse fictive de la série manga et anime Dragon Ball et située dans la Voie Lactée des Galaxies du Nord de l'Univers 7 jusqu'à sa destruction par Freezer entre les années 737-739. Planète natale des Saiyans, détruite par Freezer. Anciennement connue sous le nom de Planète Plant.",
+        "en": "Planet Vegeta, known as planet Plant before the end of the Saiyan-Tsufruian War in the year 730, is a fictional rocky planet from the Dragon Ball manga and anime series and located in the Milky Way of the Northern Galaxies of Universe 7 until its destruction at the hands of Frieza between the years 737-739. Home planet of the Saiyans, destroyed by Frieza. Previously known as Planet Plant."
+      },
+      "image": "https://dragonball-api.com/planetas/Planeta_Vegeta_en_Dragon_Ball_Super_Broly.webp"
+    },
+    {
+      "id": 4,
+      "name": {
+        "fr": "Freezer No. 79",
+        "en": "Frieza No. 79"
+      },
+      "isDestroyed": true,
+      "description": {
+        "fr": "Planète artificielle utilisée par Freezer comme base d'opérations et centre de clonage.",
+        "en": "Artificial planet used by Frieza as an operations base and cloning center."
+      },
+      "image": "https://dragonball-api.com/planetas/PlanetaFreezer.webp"
+    },
+    {
+      "id": 5,
+      "name": {
+        "fr": "Kanassa",
+        "en": "Kanassa"
+      },
+      "isDestroyed": true,
+      "description": {
+        "fr": "Planète habitée par les Kanassans et connue pour le combat entre Bardock et les habitants de la planète.",
+        "en": "Planet inhabited by the Kanassans and known for the fight between Bardock and the planet's inhabitants."
+      },
+      "image": "https://dragonball-api.com/planetas/800px-PlanetKannasa.webp"
+    },
+    {
+      "id": 6,
+      "name": {
+        "fr": "Monmar",
+        "en": "Monmar"
+      },
+      "isDestroyed": false,
+      "description": {
+        "fr": "Planète où Gohan et Krilin ont trouvé les Dragon Balls pour ressusciter leurs amis pendant la Saga de Namek.",
+        "en": "Planet where Gohan and Krillin found the Dragon Balls to revive their friends during the Namek Saga."
+      },
+      "image": "https://dragonball-api.com/planetas/monmar.webp"
+    },
+    {
+      "id": 7,
+      "name": {
+        "fr": "Yardrat",
+        "en": "Yardrat"
+      },
+      "isDestroyed": false,
+      "description": {
+        "fr": "Planète de la technique de Transmission Instantanée, apprise par Goku pendant son séjour.",
+        "en": "Planet of the Instant Transmission technique, learned by Goku during his stay."
+      },
+      "image": "https://dragonball-api.com/planetas/PlanetYardrat.webp"
+    },
+    {
+      "id": 11,
+      "name": {
+        "fr": "Kaio du Nord",
+        "en": "North Kaio"
+      },
+      "isDestroyed": false,
+      "description": {
+        "fr": "La Planète Kaio se trouve à la fin du long Chemin du Serpent. C'est là que vivent le Kaio du Nord, son animal de compagnie Bubbles, qu'il utilise comme partie de son entraînement, et Gregory.",
+        "en": "The Kaio Planet is located at the end of the long Snake Way. It is where the North Kaio, his pet Bubbles, which he uses as part of his training, and Gregory live."
+      },
+      "image": "https://dragonball-api.com/planetas/Planeta_del_Kaio_del_Norte.webp"
+    },
+    {
+      "id": 13,
+      "name": {
+        "fr": "Makyo",
+        "en": "Makyo"
+      },
+      "isDestroyed": false,
+      "description": {
+        "fr": "Makyo est une planète et la source d'alimentation de tous les êtres maléfiques, en particulier Garlic Jr., qui n'apparaît que pendant l'Arc de Garlic Jr. de Dragon Ball Z.",
+        "en": "Makyo is a planet and the power source of all evil beings, especially Garlic Jr., who only appears during the Garlic Jr. Arc of Dragon Ball Z."
+      },
+      "image": "https://dragonball-api.com/planetas/Makyo_Star.webp"
+    },
+    {
+      "id": 14,
+      "name": {
+        "fr": "Babari",
+        "en": "Babari"
+      },
+      "isDestroyed": false,
+      "description": {
+        "fr": "Planète habitée par les Babari, c'est une planète tellurique de l'Univers 10 où résident les Babariens, elle a fait sa première apparition dans l'épisode 54 de Dragon Ball Super. C'est là que Tarble, le frère de Vegeta, s'est réfugié.",
+        "en": "Planet inhabited by the Babari, it is a terrestrial planet of Universe 10 where the Babarians reside, it made its first appearance in episode 54 of Dragon Ball Super. It is where Tarble, Vegeta's brother, took refuge."
+      },
+      "image": "https://dragonball-api.com/planetas/Planeta_Babari.webp"
+    },
+    {
+      "id": 15,
+      "name": {
+        "fr": "Tsufur (Univers 6)",
+        "en": "Tsufur (Universe 6)"
+      },
+      "isDestroyed": false,
+      "description": {
+        "fr": "Planète natale des Tsufur, la race à laquelle appartenait le Dr Raichi.",
+        "en": "Home planet of the Tsufur, the race to which Dr. Raichi belonged."
+      },
+      "image": "https://dragonball-api.com/planetas/tsufur.webp"
+    },
+    {
+      "id": 16,
+      "name": {
+        "fr": "Inconnu",
+        "en": "Unknown"
+      },
+      "isDestroyed": false,
+      "description": {
+        "fr": "Sans information",
+        "en": "No information"
+      },
+      "image": "https://dragonball-api.com/planetas/planetwhatis.webp"
+    },
+    {
+      "id": 18,
+      "name": {
+        "fr": "Autre Monde",
+        "en": "Other World"
+      },
+      "isDestroyed": false,
+      "description": {
+        "fr": "L'Autre Monde en contrepartie du Monde des vivants, est, dans Dragon Ball, la version du monde des morts. C'est là que les personnages vont quand ils meurent, et aussi où résident les divinités supérieures de l'univers. Dans l'épisode 53 de l'anime, l'Autre Monde a été décrit comme 'la dimension suivante', et l'acte de souhaiter ramener à la vie une personne morte avec les Dragon Balls s'appelle 'ramener (à eux) à cette dimension'.",
+        "en": "The Other World in contrast to the World of the Living, is, in Dragon Ball, the version of the world of the dead. It is where characters go when they die, and also where the higher deities of the universe reside. In episode 53 of the anime, the Other World was described as 'the next dimension', and the act of wishing to bring a dead person back to life with the Dragon Balls is called 'bringing (them) to this dimension'."
+      },
+      "image": "https://dragonball-api.com/planetas/otro mundo.webp"
+    },
+    {
+      "id": 19,
+      "name": {
+        "fr": "Planète de Beerus",
+        "en": "Beerus' Planet"
+      },
+      "isDestroyed": false,
+      "description": {
+        "fr": "Planète de Beerus, un corps céleste situé dans le monde des vivants de l'Univers 7, qui apparaît pour la première fois dans le film Dragon Ball Z : La Bataille des Dieux.",
+        "en": "Beerus' Planet, a celestial body located within the world of the living of Universe 7, which first appears in the movie Dragon Ball Z: Battle of the Gods."
+      },
+      "image": "https://dragonball-api.com/planetas/Templo_de_Bills2.webp"
+    },
+    {
+      "id": 20,
+      "name": {
+        "fr": "Planète du Grand Kaio",
+        "en": "Grand Kaio's Planet"
+      },
+      "isDestroyed": false,
+      "description": {
+        "fr": "La Planète du Grand Kaio est là où est organisé le Tournoi des Arts Martiaux de l'Autre Monde en l'honneur de la mort du Kaio du Nord, où participent des guerriers puissants.",
+        "en": "The Grand Kaio's Planet is where the Other World Martial Arts Tournament is organized in honor of the death of the North Kaio, where powerful warriors participate."
+      },
+      "image": "https://dragonball-api.com/planetas/Planetadaikaiosama.webp"
+    },
+    {
+      "id": 21,
+      "name": {
+        "fr": "Noyau du Monde",
+        "en": "World Core"
+      },
+      "isDestroyed": false,
+      "description": {
+        "fr": "Le Noyau du Monde est la planète native de toute l'espèce nucléique, d'où proviennent les bienveillants Kaio et Kaio-shin, ainsi que les malveillants Makaio, Makaio-shin et Dieux Démoniaques en contrepartie.",
+        "en": "The World Core is the native planet of the entire nucleic species, from which the benevolent Kaio and Kaio-shin emerge, as well as the malevolent Makaio, Makaio-shin and Demon Gods in counterpart."
+      },
+      "image": "https://dragonball-api.com/planetas/nucleo_mundo.webp"
+    },
+    {
+      "id": 22,
+      "name": {
+        "fr": "Planète Sacrée",
+        "en": "Sacred Planet"
+      },
+      "isDestroyed": false,
+      "description": {
+        "fr": "La Planète Sacrée est la planète située dans le Royaume Kaio-shin où résident les Kaio-shin de l'Univers 7. Ne doit pas être confondue avec le Noyau du Monde. Le Royaume des Kaio-shin, dans lequel se trouve la planète, est un royaume spécial complètement séparé dans le macrocosme de l'Univers 7, c'est-à-dire qu'il est séparé de l'Autre Monde, du Monde des vivants et du Royaume Démoniaque Obscur.",
+        "en": "The Sacred Planet is the planet located in the Kaioshin Realm where the Kaioshin of Universe 7 reside. Should not be confused with the World Core. The Kaioshin Realm, in which the planet is located, is a special realm completely separated in the macrocosm of Universe 7, that is, it is separated from the Other World, the World of the Living and the Dark Demon Realm."
+      },
+      "image": "https://dragonball-api.com/planetas/Planeta_Sagrado.webp"
+    },
+    {
+      "id": 23,
+      "name": {
+        "fr": "Nouvelle Planète Tsufru",
+        "en": "New Planet Tsufru"
+      },
+      "isDestroyed": false,
+      "description": {
+        "fr": "La Nouvelle Planète Plant, également connue sous le nom de Nouvelle Planète Tsufru, est le nom donné à la nouvelle demeure des Tsufruiens contrôlés par Vegeta Baby, occasionné grâce au vœu accordé au moyen des Dragon Balls Ultimes de restaurer la Planète Plant dans l'orbite de la Terre.",
+        "en": "The New Planet Plant, also known as the New Planet Tsufru, is the name given to the new home of the Tsufruians controlled by Vegeta Baby, caused thanks to the wish granted through the Ultimate Dragon Balls to restore Planet Plant in Earth's orbit."
+      },
+      "image": "https://dragonball-api.com/planetas/Nuevo_planeta_plant.webp"
+    },
+    {
+      "id": 24,
+      "name": {
+        "fr": "Temple Mobile du Roi de Tout",
+        "en": "Mobile Temple of the King of All"
+      },
+      "isDestroyed": false,
+      "description": {
+        "fr": "Le temple mobile du Roi de Tout (salle du trône), est comme son nom l'indique, un temple mobile dans lequel résident les trônes des deux Rois de Tout dans le Lieu de Survie dans Dragon Ball Super.",
+        "en": "The mobile temple of the King of All (throne room), is as its name indicates, a mobile temple in which reside the thrones of the two Kings of All in the Survival Place in Dragon Ball Super."
+      },
+      "image": "https://dragonball-api.com/planetas/Trono_del_Rey_de_Todo.webp"
+    },
+    {
+      "id": 25,
+      "name": {
+        "fr": "Univers 11",
+        "en": "Universe 11"
+      },
+      "isDestroyed": false,
+      "description": {
+        "fr": "L'Univers 11, est, comme son nom l'indique, le onzième des douze univers existant actuellement dans le monde de Dragon Ball. Il est jumeau de l'Univers 2 et le lieu d'origine des Patrouilles de la Fierté.",
+        "en": "Universe 11, is, as its name indicates, the eleventh of the twelve universes currently existing in the Dragon Ball world. It is twin with Universe 2 and the place of origin of the Pride Troopers."
+      },
+      "image": "https://dragonball-api.com/planetas/Universo_11.webp"
+    }
+  ],
+  "meta": {
+    "totalItems": 20,
+    "itemCount": 20,
+    "itemsPerPage": 100,
+    "totalPages": 1,
+    "currentPage": 1
+  },
+  "links": {
+    "first": "https://dragonball-api.com/api/planets?limit=100",
+    "previous": "",
+    "next": "",
+    "last": "https://dragonball-api.com/api/planets?page=1&limit=100"
+  }
+}

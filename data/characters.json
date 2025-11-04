@@ -1,0 +1,1525 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": {
+        "fr": "Sangoku",
+        "en": "Goku"
+      },
+      "ki": "60.000.000",
+      "maxKi": "90 Septillion",
+      "race": {
+        "fr": "Saiyan",
+        "en": "Saiyan"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Le protagoniste de la série, connu pour son grand pouvoir et sa personnalité amicale. À l'origine envoyé sur Terre comme un enfant volant avec la mission de la conquérir. Cependant, une chute dans un ravin lui a infligé un coup brutal qui, bien qu'ayant failli le tuer, a altéré sa mémoire et annulé tous les instincts violents de son espèce, ce qui l'a fait grandir avec un cœur pur et bon, tout en conservant tous les pouvoirs de sa race. Cependant, dans la nouvelle continuité de Dragon Ball, il est établi qu'il a été envoyé par ses parents sur Terre dans le but de survivre à tout prix à la destruction de sa planète par Freezer. Plus tard, Kakarot, maintenant connu sous le nom de Son Goku, deviendrait le prince consort du mont Fry-pan et leader des Guerriers Z, ainsi que le plus grand défenseur de la Terre et de l'Univers 7, réussissant à les protéger de la destruction à d'innombrables reprises, bien qu'il ne se considère pas lui-même comme un héros ou un sauveur.",
+        "en": "The protagonist of the series, known for his great power and friendly personality. Originally sent to Earth as an infant with the mission to conquer it. However, falling off a cliff gave him a brutal blow that, while nearly killing him, altered his memory and nullified all the violent instincts of his species, which made him grow up with a pure and kind heart, while retaining all the powers of his race. However, in the new continuity of Dragon Ball, it is established that he was sent by his parents to Earth with the goal of surviving at all costs the destruction of his planet by Frieza. Later, Kakarot, now known as Son Goku, would become the prince consort of Mount Fry-pan and leader of the Z Fighters, as well as the greatest defender of Earth and Universe 7, managing to keep them safe from destruction on countless occasions, despite not considering himself a hero or savior."
+      },
+      "image": "https://dragonball-api.com/characters/goku_normal.webp",
+      "affiliation": {
+        "fr": "Guerrier Z",
+        "en": "Z Fighter"
+      }
+    },
+    {
+      "id": 2,
+      "name": {
+        "fr": "Végéta",
+        "en": "Vegeta"
+      },
+      "ki": "54.000.000",
+      "maxKi": "19.84 Septillion",
+      "race": {
+        "fr": "Saiyan",
+        "en": "Saiyan"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Prince des Saiyans, initialement un vilain, mais rejoint ensuite les Guerriers Z. Bien qu'au début de Dragon Ball Z, Vegeta joue un rôle antagoniste, peu après, il décide de se rebeller contre l'Empire de Freezer, devenant un allié clé pour les Guerriers Z. Avec le temps, il finit par changer sa façon d'être, optant pour rester et vivre sur Terre pour combattre à ses côtés contre les adversités imminentes à surmonter. Avec Piccolo, il est l'un des anciens ennemis de Goku qui a évolué en passant de vilain et antihéros à finalement héros au cours de l'histoire, devenant ainsi le deutéragoniste de la série.",
+        "en": "Prince of the Saiyans, initially a villain, but later joins the Z Fighters. Although at the beginning of Dragon Ball Z, Vegeta plays an antagonistic role, shortly after, he decides to rebel against Frieza's Empire, becoming a key ally for the Z Fighters. Over time, he ends up changing his way of being, choosing to stay and live on Earth to fight alongside them against the imminent adversities to overcome. Along with Piccolo, he is one of Goku's former enemies who has evolved from being a villain and antihero to finally a hero throughout the course of the story, thus becoming the deuteragonist of the series."
+      },
+      "image": "https://dragonball-api.com/characters/vegeta_normal.webp",
+      "affiliation": {
+        "fr": "Guerrier Z",
+        "en": "Z Fighter"
+      }
+    },
+    {
+      "id": 3,
+      "name": {
+        "fr": "Piccolo",
+        "en": "Piccolo"
+      },
+      "ki": "2.000.000",
+      "maxKi": "500.000.000",
+      "race": {
+        "fr": "Namek",
+        "en": "Namekian"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "C'est un Namek qui est apparu après avoir été créé dans les derniers instants de vie de son père, étant sa réincarnation actuelle. Bien qu'au début il ait été l'ennemi juré de Son Goku, avec le temps, il est devenu moins méchant jusqu'à finalement devenir un être bon et membre des Guerriers Z. Au fil du temps, il a également commencé à apprécier son disciple Son Gohan, qu'il considérait comme une sorte de 'descendant' et formant un lien d'amitié avec lui.",
+        "en": "He is a Namekian who emerged after being created in the final moments of his father's life, being his current reincarnation. Although initially he was Son Goku's archenemy, over time he became less evil until finally becoming a kind being and member of the Z Fighters. Through time, he also began to care for his disciple Son Gohan, whom he saw as a kind of 'offspring' and formed a bond of friendship with him."
+      },
+      "image": "https://dragonball-api.com/characters/picolo_normal.webp",
+      "affiliation": {
+        "fr": "Guerrier Z",
+        "en": "Z Fighter"
+      }
+    },
+    {
+      "id": 4,
+      "name": {
+        "fr": "Bulma",
+        "en": "Bulma"
+      },
+      "ki": "0",
+      "maxKi": "0",
+      "race": {
+        "fr": "Humain",
+        "en": "Human"
+      },
+      "gender": {
+        "fr": "Féminin",
+        "en": "Female"
+      },
+      "description": {
+        "fr": "Bulma est la protagoniste féminine de la série manga Dragon Ball et ses adaptations en anime Dragon Ball, Dragon Ball Z, Dragon Ball Super et Dragon Ball GT. Elle est la fille du Dr Brief et de sa femme Panchy, la sœur cadette de Tights et une grande amie de Son Goku avec qui elle initie la recherche des Dragon Balls. Dans Dragon Ball Z, elle a eu Trunks, premier-né de celui qui serait son mari Vegeta, sa fille Bra et son fils adulte du temps alternatif Trunks du Futur Alternatif.",
+        "en": "Bulma is the female protagonist of the Dragon Ball manga series and its anime adaptations Dragon Ball, Dragon Ball Z, Dragon Ball Super and Dragon Ball GT. She is the daughter of Dr. Brief and his wife Panchy, the younger sister of Tights and a great friend of Son Goku with whom she begins the search for the Dragon Balls. In Dragon Ball Z, she had Trunks, firstborn of who would be her husband Vegeta, her daughter Bra and her adult son from the alternate future Trunks of the Alternate Future."
+      },
+      "image": "https://dragonball-api.com/characters/bulma.webp",
+      "affiliation": {
+        "fr": "Guerrier Z",
+        "en": "Z Fighter"
+      }
+    },
+    {
+      "id": 5,
+      "name": {
+        "fr": "Freezer",
+        "en": "Frieza"
+      },
+      "ki": "530.000",
+      "maxKi": "52.71 Septillion",
+      "race": {
+        "fr": "Race Freezer",
+        "en": "Frieza Race"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Freezer est le tyran spatial et l'antagoniste principal de la saga de Freezer.",
+        "en": "Frieza is the space tyrant and main antagonist of the Frieza Saga."
+      },
+      "image": "https://dragonball-api.com/characters/Freezer.webp",
+      "affiliation": {
+        "fr": "Armée de Freezer",
+        "en": "Army of Frieza"
+      }
+    },
+    {
+      "id": 6,
+      "name": {
+        "fr": "Zarbon",
+        "en": "Zarbon"
+      },
+      "ki": "20.000",
+      "maxKi": "30.000",
+      "race": {
+        "fr": "Race Freezer",
+        "en": "Frieza Race"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Zarbon est l'un des sbires de Freezer et un combattant puissant.",
+        "en": "Zarbon is one of Frieza's henchmen and a powerful fighter."
+      },
+      "image": "https://dragonball-api.com/characters/zarbon.webp",
+      "affiliation": {
+        "fr": "Armée de Freezer",
+        "en": "Army of Frieza"
+      }
+    },
+    {
+      "id": 7,
+      "name": {
+        "fr": "Dodoria",
+        "en": "Dodoria"
+      },
+      "ki": "18.000",
+      "maxKi": "20.000",
+      "race": {
+        "fr": "Race Freezer",
+        "en": "Frieza Race"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Dodoria est un autre sbire de Freezer connu pour sa brutalité.",
+        "en": "Dodoria is another of Frieza's henchmen known for his brutality."
+      },
+      "image": "https://dragonball-api.com/characters/dodoria.webp",
+      "affiliation": {
+        "fr": "Armée de Freezer",
+        "en": "Army of Frieza"
+      }
+    },
+    {
+      "id": 8,
+      "name": {
+        "fr": "Ginyu",
+        "en": "Ginyu"
+      },
+      "ki": "9.000",
+      "maxKi": "25.000",
+      "race": {
+        "fr": "Race Freezer",
+        "en": "Frieza Race"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Ginyu est le leader de l'élite des mercenaires les plus prestigieux de l'Armée de Freeza, qui porte le nom de Forces Spéciales Ginew en son honneur.",
+        "en": "Ginyu is the leader of the elite of the most prestigious mercenaries of Frieza's Army, which bears the name Ginyu Special Forces in his honor."
+      },
+      "image": "https://dragonball-api.com/characters/ginyu.webp",
+      "affiliation": {
+        "fr": "Armée de Freezer",
+        "en": "Army of Frieza"
+      }
+    },
+    {
+      "id": 9,
+      "name": {
+        "fr": "Cell",
+        "en": "Cell"
+      },
+      "ki": "250.000.000",
+      "maxKi": "5 Billion",
+      "race": {
+        "fr": "Androïde",
+        "en": "Android"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Cell, connu sous le nom de Célula en Espagne, est un bio-androïde créé par l'ordinateur du Dr Gero, qui vient du futur de la ligne 3 avec l'intention de se venger de Goku pour avoir anéanti l'Armée du Ruban Rouge, et avec cela le rêve de tout vilain : dominer le monde. Il est l'antagoniste principal de l'Arc des Androïdes et Cell.",
+        "en": "Cell, known as Célula in Spain, is a bio-android created by Dr. Gero's computer, who came from the future of timeline 3 with the intention of taking revenge on Goku for destroying the Red Ribbon Army, and with it the dream of every villain: to dominate the world. He is the main antagonist of the Androids and Cell Arc."
+      },
+      "image": "https://dragonball-api.com/characters/celula.webp",
+      "affiliation": {
+        "fr": "Indépendant",
+        "en": "Freelancer"
+      }
+    },
+    {
+      "id": 10,
+      "name": {
+        "fr": "Gohan",
+        "en": "Gohan"
+      },
+      "ki": "45.000.000",
+      "maxKi": "40 septillion",
+      "race": {
+        "fr": "Saiyan",
+        "en": "Saiyan"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Son Gohan en Espagne, ou simplement Gohan en Amérique hispanique, est l'un des personnages principaux des arcs narratifs de Dragon Ball Z, Dragon Ball Super et Dragon Ball GT. C'est un métis entre Saiyan et humain terrien. Il est le premier fils de Son Goku et Chichi, le frère aîné de Son Goten, le mari de Videl et le père de Pan.",
+        "en": "Son Gohan in Spain, or simply Gohan in Latin America, is one of the main characters of the story arcs of Dragon Ball Z, Dragon Ball Super and Dragon Ball GT. He is a hybrid between Saiyan and Earthling human. He is the first son of Son Goku and Chi-Chi, the older brother of Son Goten, the husband of Videl and the father of Pan."
+      },
+      "image": "https://dragonball-api.com/characters/gohan.webp",
+      "affiliation": {
+        "fr": "Guerrier Z",
+        "en": "Z Fighter"
+      }
+    },
+    {
+      "id": 11,
+      "name": {
+        "fr": "Krilin",
+        "en": "Krillin"
+      },
+      "ki": "1.000.000",
+      "maxKi": "1 Billion",
+      "race": {
+        "fr": "Humain",
+        "en": "Human"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Ami proche de Goku et guerrier courageux, c'est un personnage du manga et anime Dragon Ball. C'est l'un des principaux disciples de Kame Sennin, Guerrier Z, et le meilleur ami de Son Goku. Il est avec Bulma l'un des personnages de soutien principaux de Dragon Ball, Dragon Ball Z et Dragon Ball Super. Il apparaît dans Dragon Ball GT comme personnage secondaire. Dans l'Arc de Majin Boo, il prend sa retraite des arts martiaux, optant pour fonder une famille, comme mari de l'Androïde Numéro 18 et père de Marron.",
+        "en": "Close friend of Goku and brave warrior, he is a character from the Dragon Ball manga and anime. He is one of the main disciples of Master Roshi, Z Fighter, and the best friend of Son Goku. Along with Bulma, he is one of the main supporting characters of Dragon Ball, Dragon Ball Z and Dragon Ball Super. He appears in Dragon Ball GT as a secondary character. In the Majin Buu Arc, he retires from martial arts, choosing to start a family, as the husband of Android Number 18 and father of Marron."
+      },
+      "image": "https://dragonball-api.com/characters/Krilin_Universo7.webp",
+      "affiliation": {
+        "fr": "Guerrier Z",
+        "en": "Z Fighter"
+      }
+    },
+    {
+      "id": 12,
+      "name": {
+        "fr": "Tenshinhan",
+        "en": "Tenshinhan"
+      },
+      "ki": "2.400.000",
+      "maxKi": "80.000.000",
+      "race": {
+        "fr": "Humain",
+        "en": "Human"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Maître des arts martiaux et membre des Guerriers Z. C'est un personnage qui apparaît dans le manga et l'anime de Dragon Ball, Dragon Ball Z, Dragon Ball GT et plus tard dans Dragon Ball Super.",
+        "en": "Martial arts master and member of the Z Fighters. He is a character that appears in the Dragon Ball manga and anime, Dragon Ball Z, Dragon Ball GT and later in Dragon Ball Super."
+      },
+      "image": "https://dragonball-api.com/characters/Tenshinhan_Universo7.webp",
+      "affiliation": {
+        "fr": "Guerrier Z",
+        "en": "Z Fighter"
+      }
+    },
+    {
+      "id": 13,
+      "name": {
+        "fr": "Yamcha",
+        "en": "Yamcha"
+      },
+      "ki": "1.980.000",
+      "maxKi": "4.000.000",
+      "race": {
+        "fr": "Humain",
+        "en": "Human"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Lutteur qui était autrefois un bandit du désert.",
+        "en": "Fighter who used to be a desert bandit."
+      },
+      "image": "https://dragonball-api.com/characters/Final_Yamcha.webp",
+      "affiliation": {
+        "fr": "Guerrier Z",
+        "en": "Z Fighter"
+      }
+    },
+    {
+      "id": 14,
+      "name": {
+        "fr": "Chichi",
+        "en": "Chi-Chi"
+      },
+      "ki": "0",
+      "maxKi": "0",
+      "race": {
+        "fr": "Humain",
+        "en": "Human"
+      },
+      "gender": {
+        "fr": "Féminin",
+        "en": "Female"
+      },
+      "description": {
+        "fr": "Épouse de Goku et mère de Gohan. Elle est la princesse du Mont Fry-pan étant la fille de la défunte reine de cette montagne et du Roi Gyuma, elle a fini par rencontrer Son Goku alors qu'elle n'était qu'une enfant pour des années plus tard, pendant son adolescence, devenir sa femme et devenir la mère stricte mais aimante de Gohan et Goten.",
+        "en": "Wife of Goku and mother of Gohan. She is the princess of Mount Fry-pan, being the daughter of the late queen of this mountain and King Gyuma, she ended up meeting Son Goku when she was just a child to years later, during her adolescence, become his wife and become the strict but loving mother of Gohan and Goten."
+      },
+      "image": "https://dragonball-api.com/characters/ChiChi_DBS.webp",
+      "affiliation": {
+        "fr": "Guerrier Z",
+        "en": "Z Fighter"
+      }
+    },
+    {
+      "id": 15,
+      "name": {
+        "fr": "Gotenks",
+        "en": "Gotenks"
+      },
+      "ki": "65.600.000",
+      "maxKi": "34.8 Billion",
+      "race": {
+        "fr": "Saiyan",
+        "en": "Saiyan"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Gotenks, également connu initialement sous le nom de Gotrunk dans le doublage espagnol d'Espagne, est le résultat de la Danse de Fusion effectuée correctement par Goten et Trunks.",
+        "en": "Gotenks, also known initially as Gotrunk in the Spanish dubbing of Spain, is the result of the Fusion Dance carried out correctly by Goten and Trunks."
+      },
+      "image": "https://dragonball-api.com/characters/Gotenks_Artwork.webp",
+      "affiliation": {
+        "fr": "Guerrier Z",
+        "en": "Z Fighter"
+      }
+    },
+    {
+      "id": 16,
+      "name": {
+        "fr": "Trunks",
+        "en": "Trunks"
+      },
+      "ki": "50.000.000",
+      "maxKi": "37.4 septillion",
+      "race": {
+        "fr": "Saiyan",
+        "en": "Saiyan"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Fils de Vegeta et Bulma. C'est un métis entre humain terrien et Saiyan né sur Terre, et fils de Bulma et Vegeta, qui est introduit dans l'Arc des Androïdes et Cell. Plus tard dans sa vie en tant que jeune, il finit par devenir un combattant d'arts martiaux, le meilleur ami de Son Goten et le frère aîné de sa sœur Bra.",
+        "en": "Son of Vegeta and Bulma. He is a hybrid between Earthling human and Saiyan born on Earth, and son of Bulma and Vegeta, who is introduced in the Androids and Cell Arc. Later in his life as a young man, he ends up becoming a martial arts fighter, the best friend of Son Goten and the older brother of his sister Bra."
+      },
+      "image": "https://dragonball-api.com/characters/Trunks_Buu_Artwork.webp",
+      "affiliation": {
+        "fr": "Guerrier Z",
+        "en": "Z Fighter"
+      }
+    },
+    {
+      "id": 17,
+      "name": {
+        "fr": "Maître Roshi",
+        "en": "Master Roshi"
+      },
+      "ki": "500.000",
+      "maxKi": "350.000.000",
+      "race": {
+        "fr": "Humain",
+        "en": "Human"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Maître d'arts martiaux et mentor de Goku. Connu sous le nom de Muten Roshi, il fut à son époque le Terrien le plus fort de la Terre, et beaucoup de gens se souviennent de lui comme du 'Dieu des Arts Martiaux', mais avant de pouvoir porter ce titre, il a dû travailler et étudier les arts martiaux avec son maître Mutaito et son rival éternel Tsuru Sennin.",
+        "en": "Martial arts master and mentor of Goku. Known as Muten Roshi, he was at his time the strongest Earthling on Earth, and many people remember him as the 'God of Martial Arts', but before being able to hold that title he had to work and study martial arts with his master Mutaito and his eternal rival Tsuru-Sen'nin."
+      },
+      "image": "https://dragonball-api.com/characters/roshi.webp",
+      "affiliation": {
+        "fr": "Guerrier Z",
+        "en": "Z Fighter"
+      }
+    },
+    {
+      "id": 18,
+      "name": {
+        "fr": "Bardock",
+        "en": "Bardock"
+      },
+      "ki": "450.000",
+      "maxKi": "180.000.000",
+      "race": {
+        "fr": "Saiyan",
+        "en": "Saiyan"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "C'est un Saiyan de classe basse provenant de la Planète Vegeta de l'Univers 7. Il appartient à l'Armée Saiyan, qui est sous le leadership du Roi Vegeta, et est chef de son escadron pendant l'annexion de la planète par les forces coloniales de l'Empire de Freezer. Il est l'époux de Gine et le père biologique de Kakarotto et Raditz.",
+        "en": "He is a low-class Saiyan from Planet Vegeta of Universe 7. He belongs to the Saiyan Army, which is under the leadership of King Vegeta, and is the leader of his squad during the annexation of the planet by the colonial forces of Frieza's Empire. He is the husband of Gine and biological father of Kakarotto and Raditz."
+      },
+      "image": "https://dragonball-api.com/characters/Bardock_Artwork.webp",
+      "affiliation": {
+        "fr": "Guerrier Z",
+        "en": "Z Fighter"
+      }
+    },
+    {
+      "id": 19,
+      "name": {
+        "fr": "Launch",
+        "en": "Launch"
+      },
+      "ki": "0",
+      "maxKi": "0",
+      "race": {
+        "fr": "Humain",
+        "en": "Human"
+      },
+      "gender": {
+        "fr": "Féminin",
+        "en": "Female"
+      },
+      "description": {
+        "fr": "Personnage qui subit des changements de personnalité en éternuant. C'est l'un des personnages principaux du manga Dragon Ball et de son anime homonyme ; Lunch est une fille qui souffre d'un trouble de la double personnalité qui, à la suite de ses réactions allergiques, provoque qu'elle alterne entre deux personnalités différentes, aucune des personnalités ne se souvient de ce que l'autre a fait ou dit.",
+        "en": "Character who suffers personality changes when sneezing. She is one of the main characters of the Dragon Ball manga and its同名 anime; Lunch is a girl who suffers from a double personality disorder that, as a result of her allergic reactions, causes her to switch between two different personalities, neither personality remembers what the other did or said."
+      },
+      "image": "https://dragonball-api.com/characters/Lunch_traje_de_sirvienta_en_el_manga.webp",
+      "affiliation": {
+        "fr": "Guerrier Z",
+        "en": "Z Fighter"
+      }
+    },
+    {
+      "id": 20,
+      "name": {
+        "fr": "Mr. Satan",
+        "en": "Mr. Satan"
+      },
+      "ki": "450",
+      "maxKi": "5.000",
+      "race": {
+        "fr": "Humain",
+        "en": "Human"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Lutteur humain célèbre pour s'attribuer le mérite des victoires des Guerriers Z.",
+        "en": "Human fighter famous for taking credit for the Z Fighters' victories."
+      },
+      "image": "https://dragonball-api.com/characters/Mr_Satan_DBSuper.webp",
+      "affiliation": {
+        "fr": "Autre",
+        "en": "Other"
+      }
+    },
+    {
+      "id": 21,
+      "name": {
+        "fr": "Dende",
+        "en": "Dende"
+      },
+      "ki": "3.200",
+      "maxKi": "3.200",
+      "race": {
+        "fr": "Namek",
+        "en": "Namekian"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Successeur de Piccolo en tant que nouveau Namek protecteur de la Terre. C'est un petit Namek, qui vivait dans le village de Moori, avec son frère Scargo et beaucoup d'autres de son espèce. Il est le fils 108 du Grand Patriarche et plus tard Dieu de la Terre, remplaçant Dieu.",
+        "en": "Successor of Piccolo as the new Namekian protector of Earth. He is a small Namekian, who lived in Moori's village, together with his brother Scargo and many others of his species. He is the 108th son of the Great Elder and later God of Earth, replacing God."
+      },
+      "image": "https://dragonball-api.com/characters/Dende_Artwork.webp",
+      "affiliation": {
+        "fr": "Guerrier Z",
+        "en": "Z Fighter"
+      }
+    },
+    {
+      "id": 22,
+      "name": {
+        "fr": "Androïde 17",
+        "en": "Android 17"
+      },
+      "ki": "320.000.000",
+      "maxKi": "40 Quintillion",
+      "race": {
+        "fr": "Androïde",
+        "en": "Android"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Avant d'être kidnappé, il est le frère jumeau de l'Androïde Numéro 18, qui comme elle avant d'être un androïde était un humain normal jusqu'à ce qu'ils soient kidnappés par le Dr Gero, et c'est pourquoi ils le détestent. Après sa transformation d'humain en androïde, on lui a inséré une puce dans le but de détruire Son Goku, qui dans sa jeunesse a exterminé l'Armée du Ruban Rouge. Se considérant comme défectueux parce qu'il ne voulait être 'l'esclave de personne', le Dr Gero leur avait placé à tous deux, un dispositif d'arrêt pour les arrêter à tout moment de désobéissance, mais lorsque le scientifique les réveille, le ressentiment et la rébellion de 17 étaient tels qu'il s'est chargé de détruire le contrôle qui l'enfermerait à nouveau et a ensuite tué sans pitié son propre créateur. Sa situation lui retomberait dessus, car Cell avait pour mission d'absorber 17 et 18 pour compléter son développement et devenir Cell Parfait.",
+        "en": "Before being kidnapped, he is the twin brother of Android Number 18, who like her before being an Android was a normal human until they were kidnapped by Dr. Gero, and that is why they hate him. After his change from human to Android, a chip was inserted into him with the goal of destroying Son Goku, who in his youth exterminated the Red Ribbon Army. Considering himself defective because he didn't want to be 'anyone's slave', Dr. Gero had placed on both of them, a shutdown device to stop them at any moment of disobedience, but when the scientist wakes them up, the resentment and rebellion of 17 were such that he took care of destroying the control that would lock him up again and then mercilessly killed his own creator. His situation would backfire on him, as Cell had the mission to absorb 17 and 18 to complete his development and become Perfect Cell."
+      },
+      "image": "https://dragonball-api.com/characters/17_Artwork.webp",
+      "affiliation": {
+        "fr": "Vilain",
+        "en": "Villain"
+      }
+    },
+    {
+      "id": 23,
+      "name": {
+        "fr": "Androïde 16",
+        "en": "Android 16"
+      },
+      "ki": "440.000.000",
+      "maxKi": "440.000.000",
+      "race": {
+        "fr": "Androïde",
+        "en": "Android"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "L'Androïde 16 est un androïde géant connu pour son amour de la nature et de la vie.",
+        "en": "Android 16 is a giant android known for his love of nature and life."
+      },
+      "image": "https://dragonball-api.com/characters/Androide_16.webp",
+      "affiliation": {
+        "fr": "Vilain",
+        "en": "Villain"
+      }
+    },
+    {
+      "id": 24,
+      "name": {
+        "fr": "Androïde 19",
+        "en": "Android 19"
+      },
+      "ki": "122.000.000",
+      "maxKi": "160,000,000",
+      "race": {
+        "fr": "Androïde",
+        "en": "Android"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "L'Androïde 19 est l'un des androïdes créés par le Dr Gero.",
+        "en": "Android 19 is one of the androids created by Dr. Gero."
+      },
+      "image": "https://dragonball-api.com/characters/Android19.webp",
+      "affiliation": {
+        "fr": "Vilain",
+        "en": "Villain"
+      }
+    },
+    {
+      "id": 25,
+      "name": {
+        "fr": "Androïde 20 (Dr Gero)",
+        "en": "Android 20 (Dr. Gero)"
+      },
+      "ki": "128.000.000",
+      "maxKi": "158.100.000",
+      "race": {
+        "fr": "Androïde",
+        "en": "Android"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Le Dr Gero est le scientifique fou qui a créé les androïdes 17, 18 et 19.",
+        "en": "Dr. Gero is the mad scientist who created androids 17, 18 and 19."
+      },
+      "image": "https://dragonball-api.com/characters/Dr._Gero nadroide 20.webp",
+      "affiliation": {
+        "fr": "Vilain",
+        "en": "Villain"
+      }
+    },
+    {
+      "id": 26,
+      "name": {
+        "fr": "Androïde 13",
+        "en": "Android 13"
+      },
+      "ki": "195.000.000",
+      "maxKi": "562.500.000",
+      "race": {
+        "fr": "Androïde",
+        "en": "Android"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "L'Androïde 13 est un androïde dangereux qui apparaît dans le film 'Le Retour de Cooler'.",
+        "en": "Android 13 is a dangerous android that appears in the movie 'The Return of Cooler'."
+      },
+      "image": "https://dragonball-api.com/characters/Androide13normal.webp",
+      "affiliation": {
+        "fr": "Vilain",
+        "en": "Villain"
+      }
+    },
+    {
+      "id": 27,
+      "name": {
+        "fr": "Androïde 14",
+        "en": "Android 14"
+      },
+      "ki": "192.500.000",
+      "maxKi": "192.500.000",
+      "race": {
+        "fr": "Androïde",
+        "en": "Android"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "L'Androïde 14 est un autre androïde qui apparaît dans le même film que l'Androïde 13.",
+        "en": "Android 14 is another android that appears in the same movie as Android 13."
+      },
+      "image": "https://dragonball-api.com/characters/14Dokkan.webp",
+      "affiliation": {
+        "fr": "Vilain",
+        "en": "Villain"
+      }
+    },
+    {
+      "id": 28,
+      "name": {
+        "fr": "Androïde 15",
+        "en": "Android 15"
+      },
+      "ki": "175.000.000",
+      "maxKi": "175.000.000",
+      "race": {
+        "fr": "Androïde",
+        "en": "Android"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "L'Androïde 15 est un autre androïde qui apparaît dans le même film que l'Androïde 13.",
+        "en": "Android 15 is another android that appears in the same movie as Android 13."
+      },
+      "image": "https://dragonball-api.com/characters/15Dokkan.webp",
+      "affiliation": {
+        "fr": "Vilain",
+        "en": "Villain"
+      }
+    },
+    {
+      "id": 29,
+      "name": {
+        "fr": "Nail",
+        "en": "Nail"
+      },
+      "ki": "42.000 ",
+      "maxKi": "42.000",
+      "race": {
+        "fr": "Namek",
+        "en": "Namekian"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "C'est un Namek (habitant de la planète Namek), qui se caractérise par faire partie des rares membres de la 'lignée guerrière', et être le plus puissant parmi eux avec Piccolo.",
+        "en": "He is a Namekian (inhabitant of the planet Namek), who is characterized by being part of the scarce members of the 'warrior lineage', and being the most powerful among them along with Piccolo."
+      },
+      "image": "https://dragonball-api.com/characters/Nail_Artwork.webp",
+      "affiliation": {
+        "fr": "Guerrier Z",
+        "en": "Z Fighter"
+      }
+    },
+    {
+      "id": 30,
+      "name": {
+        "fr": "Raditz",
+        "en": "Raditz"
+      },
+      "ki": "1.500 ",
+      "maxKi": "1.500 ",
+      "race": {
+        "fr": "Saiyan",
+        "en": "Saiyan"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Il est le fils de Bardock et Gine, et le frère aîné de Son Goku. Il est l'un des rares Saiyans à avoir survécu à la destruction de la Planète Vegeta, et faisait partie de l'équipe de Vegeta. Il est le premier antagoniste de Dragon Ball Z.",
+        "en": "He is the son of Bardock and Gine, and older brother of Son Goku. He is one of the few Saiyans who survived the destruction of Planet Vegeta, and was part of Vegeta's team. He is the first antagonist of Dragon Ball Z."
+      },
+      "image": "https://dragonball-api.com/characters/Raditz_artwork_Dokkan.webp",
+      "affiliation": {
+        "fr": "Armée de Freezer",
+        "en": "Army of Frieza"
+      }
+    },
+    {
+      "id": 31,
+      "name": {
+        "fr": "Babidi",
+        "en": "Babidi"
+      },
+      "ki": "0",
+      "maxKi": "0",
+      "race": {
+        "fr": "Majin",
+        "en": "Majin"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Connu également sous le nom de Bóbidi ou Bábidi, c'est un puissant sorcier madoshi, 'fils' du grand magicien Bibbidi, fondateur de la famille Majin. Le 'M' qu'ils portent tous les deux sur la ceinture de leurs tenues ainsi que le front de ceux qui ont été possédés pour faire partie de la famille Majin.",
+        "en": "Also known as Bóbidi or Bábidi, he is a powerful madoshi wizard, 'son' of the great wizard Bibbidi, founder of the Majin family. The 'M' that both wear on the belt of their outfits as well as the forehead of those who have been possessed to be part of the Majin family."
+      },
+      "image": "https://dragonball-api.com/characters/Babidi_Artwork.webp",
+      "affiliation": {
+        "fr": "Vilain",
+        "en": "Villain"
+      }
+    },
+    {
+      "id": 32,
+      "name": {
+        "fr": "Majin Boo",
+        "en": "Majin Buu"
+      },
+      "ki": "8 Billion",
+      "maxKi": "100 Trillion",
+      "race": {
+        "fr": "Majin",
+        "en": "Majin"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Également connu sous le nom de Boo original, c'est la forme originale et pure de Majin-Boo, et la dernière forme de Boo qui apparaît dans Dragon Ball Z.",
+        "en": "Also known as original Boo, he is the original and pure form of Majin-Boo, and the last form of Boo that appears in Dragon Ball Z."
+      },
+      "image": "https://dragonball-api.com/characters/BuuGordo_Universo7.webp",
+      "affiliation": {
+        "fr": "Vilain",
+        "en": "Villain"
+      }
+    },
+    {
+      "id": 33,
+      "name": {
+        "fr": "Beerus",
+        "en": "Bills"
+      },
+      "ki": "102 Billion",
+      "maxKi": "100 septillion",
+      "race": {
+        "fr": "Dieu",
+        "en": "God"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Dieu de la Destruction Beerus, connu également sous le nom de Beers, ou Bills en Amérique hispanique et initialement en Espagne, est un personnage qui a été introduit dans le film Dragon Ball Z : La Bataille des Dieux, où il est l'antagoniste principal du film, et qui apparaît dans le manga et anime de Dragon Ball Super comme un personnage principal. Il occupe le poste de Dieu de la Destruction de tout l'Univers 7 étant le lieu où se déroule l'histoire de Dragon Ball.",
+        "en": "God of Destruction Beerus, also known as Beers, or Bills in Latin America and initially in Spain, is a character who was introduced in the movie Dragon Ball Z: Battle of Gods, where he is the main antagonist of the movie, and who appears in the Dragon Ball Super manga and anime as a main character. He holds the position of God of Destruction of the entire Universe 7 being the place where the Dragon Ball story takes place."
+      },
+      "image": "https://dragonball-api.com/characters/Beerus_DBS_Broly_Artwork.webp",
+      "affiliation": {
+        "fr": "Autre",
+        "en": "Other"
+      }
+    },
+    {
+      "id": 34,
+      "name": {
+        "fr": "Whis",
+        "en": "Whis"
+      },
+      "ki": "15 septillion",
+      "maxKi": "110 septillion",
+      "race": {
+        "fr": "Ange",
+        "en": "Angel"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Whis est l'un des fils du Grand Prêtre, frère cadet de Vados, Korn et Kus. Il est l'ange guide chargé d'assister et de servir de maître au Dieu de la Destruction de l'Univers 7, Beerus.",
+        "en": "Whis is one of the sons of the Grand Priest, younger brother of Vados, Korn and Kus. He is the guiding angel in charge of assisting and serving as master to the God of Destruction of Universe 7, Beerus."
+      },
+      "image": "https://dragonball-api.com/characters/Whis_DBS_Broly_Artwork.webp",
+      "affiliation": {
+        "fr": "Assistant de Beerus",
+        "en": "Assistant of Beerus"
+      }
+    },
+    {
+      "id": 35,
+      "name": {
+        "fr": "Zeno",
+        "en": "Zeno"
+      },
+      "ki": "500 Septillion",
+      "maxKi": "500 Septillion",
+      "race": {
+        "fr": "Inconnu",
+        "en": "Unknown"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Zeno est l'être suprême du multivers et a un pouvoir écrasant. Le Roi de Tout, également connu sous le nom de Zen Oo (Zeno Sama en Espagne et Zen Oo Sama en Amérique hispanique) et surnommé par Son Goku sous le nom de Todito, est le souverain et dieu absolu de tous les univers et le souverain suprême de tout ce qui existe dans Dragon Ball.",
+        "en": "Zeno is the supreme being of the multiverse and has overwhelming power. The King of All, also known as Zen Oo (Zeno Sama in Spain and Zen Oo Sama in Latin America) and nicknamed by Son Goku as Todito, is the ruler and absolute god of all universes and the supreme sovereign of everything existing in Dragon Ball."
+      },
+      "image": "https://dragonball-api.com/characters/Zeno_Artwork.webp",
+      "affiliation": {
+        "fr": "Autre",
+        "en": "Other"
+      }
+    },
+    {
+      "id": 37,
+      "name": {
+        "fr": "Kibito Shin",
+        "en": "Kibito-Shin"
+      },
+      "ki": "3.2 Billion",
+      "maxKi": "3.2 Billion",
+      "race": {
+        "fr": "Dieu",
+        "en": "God"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "est la fusion entre Shin et Kibito. Ils ont été unis de façon permanente grâce à l'utilisation des mythiques boucles d'oreilles Pothala. Il est actuellement séparé grâce à un vœu accordé par les Dragon Balls nameks.",
+        "en": "is the fusion between Shin and Kibito. They were permanently united through the use of the mythical Pothala earrings. He is currently separated thanks to a wish granted by the Namekian Dragon Balls."
+      },
+      "image": "https://dragonball-api.com/characters/Kibito_shin_Artwork.webp",
+      "affiliation": {
+        "fr": "Autre",
+        "en": "Other"
+      }
+    },
+    {
+      "id": 38,
+      "name": {
+        "fr": "Jiren",
+        "en": "Jiren"
+      },
+      "ki": "121 Quintillion",
+      "maxKi": "12.1 Septillion",
+      "race": {
+        "fr": "Race Jiren",
+        "en": "Jiren Race"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Jiren est un puissant combattant de l'Univers 11 et l'un des adversaires les plus redoutables du tournoi.",
+        "en": "Jiren is a powerful fighter from Universe 11 and one of the most formidable opponents in the tournament."
+      },
+      "image": "https://dragonball-api.com/characters/Jiren.webp",
+      "affiliation": {
+        "fr": "Patrouille de la Fierté",
+        "en": "Pride Troopers"
+      }
+    },
+    {
+      "id": 39,
+      "name": {
+        "fr": "Toppo",
+        "en": "Toppo"
+      },
+      "ki": "99 Quadrillion",
+      "maxKi": "7.5 Sextillion",
+      "race": {
+        "fr": "Dieu",
+        "en": "God"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Toppo est le leader des Patrouilles de la Fierté, guerriers de la justice de l'Univers 11 qui agissent comme protecteurs de la paix et super-héros du bien. Il a été entraîné par l'ange guide Marcarita, devenant ainsi un candidat comme futur Dieu de la Destruction dans son univers.",
+        "en": "Toppo is the leader of the Pride Troopers, warriors of justice from Universe 11 who act as protectors of peace and superheroes of good. He has been trained by the guiding angel Marcarita, thus becoming a candidate as future God of Destruction in his universe."
+      },
+      "image": "https://dragonball-api.com/characters/Toppo.webp",
+      "affiliation": {
+        "fr": "Patrouille de la Fierté",
+        "en": "Pride Troopers"
+      }
+    },
+    {
+      "id": 40,
+      "name": {
+        "fr": "Dyspo",
+        "en": "Dyspo"
+      },
+      "ki": "50 Trillion",
+      "maxKi": "150 Quintillion",
+      "race": {
+        "fr": "Dieu",
+        "en": "God"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Dyspo est l'un des membres de l'Équipe Univers 11 comme l'un des soldats les plus puissants des Patrouilles de la Fierté avec Jiren et son leader Toppo.",
+        "en": "Dyspo is one of the members of Team Universe 11 as one of the most powerful soldiers of the Pride Troopers along with Jiren and their leader Toppo."
+      },
+      "image": "https://dragonball-api.com/characters/Dispo_render.webp",
+      "affiliation": {
+        "fr": "Patrouille de la Fierté",
+        "en": "Pride Troopers"
+      }
+    },
+    {
+      "id": 42,
+      "name": {
+        "fr": "Marcarita",
+        "en": "Marcarita"
+      },
+      "ki": "10 septillion",
+      "maxKi": "99.5 septillion",
+      "race": {
+        "fr": "Ange",
+        "en": "Angel"
+      },
+      "gender": {
+        "fr": "Féminin",
+        "en": "Female"
+      },
+      "description": {
+        "fr": "Marcarita est l'ange guide de l'Univers 11, servante et maître d'arts martiaux du Dieu de la Destruction Vermoud. C'est un personnage de l'Arc de la Survie Universelle de Dragon Ball Super.",
+        "en": "Marcarita is the guiding angel of Universe 11, servant and martial arts master of the God of Destruction Vermoud. She is a character from the Universal Survival Arc of Dragon Ball Super."
+      },
+      "image": "https://dragonball-api.com/characters/Marcarita.webp",
+      "affiliation": {
+        "fr": "Assistante de Vermoud",
+        "en": "Assistant of Vermoud"
+      }
+    },
+    {
+      "id": 43,
+      "name": {
+        "fr": "Vermoud",
+        "en": "Vermoudh"
+      },
+      "ki": "9.9 Septillion",
+      "maxKi": "100 septillion",
+      "race": {
+        "fr": "Dieu",
+        "en": "God"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "C'est l'individu qui occupe actuellement le poste de Dieu de la Destruction dans l'Univers 11, poste qu'il a obtenu après avoir abandonné son adhésion en tant que Soldat de la Fierté au sein des Patrouilles de la Fierté.",
+        "en": "He is the individual who currently holds the position of God of Destruction in Universe 11, a position he obtained after abandoning his membership as a Pride Soldier within the Pride Troopers."
+      },
+      "image": "https://dragonball-api.com/characters/Vermoud.webp",
+      "affiliation": {
+        "fr": "Patrouille de la Fierté",
+        "en": "Pride Troopers"
+      }
+    },
+    {
+      "id": 44,
+      "name": {
+        "fr": "Grand Prêtre",
+        "en": "Grand Priest"
+      },
+      "ki": "969 Googolplex",
+      "maxKi": "969 Googolplex",
+      "race": {
+        "fr": "Ange",
+        "en": "Angel"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Le Grand Prêtre est le superviseur du tournoi et l'un des êtres les plus puissants. Grand Ministre des Omni-Rois, c'est un ange qui agit comme conseiller proche et figure guide de Zeno et du Futur Zeno. De temps en temps, il fait appliquer les Décrets Divins des Zenos et accueille les invités dans son palais. Le Grand Ministre est aussi père de treize Anges, dont douze servent les Dieux de la Destruction. Par sa position et son pouvoir, il est peut-être le deuxième être le plus fort du Multivers.",
+        "en": "The Grand Priest is the supervisor of the tournament and one of the most powerful beings. Grand Minister of the Omni-Kings, he is an angel who acts as close advisor and guiding figure to Zeno and Future Zeno. Occasionally he enforces the Divine Decrees of the Zenos and welcomes guests to his palace. The Grand Minister is also father of thirteen Angels, of which twelve serve the Gods of Destruction. By his position and power, he is perhaps the second strongest being in the Multiverse."
+      },
+      "image": "https://dragonball-api.com/characters/Grand priest.webp",
+      "affiliation": {
+        "fr": "Autre",
+        "en": "Other"
+      }
+    },
+    {
+      "id": 63,
+      "name": {
+        "fr": "Kaio du Nord",
+        "en": "North Kaio"
+      },
+      "ki": "6.000",
+      "maxKi": "6.000",
+      "race": {
+        "fr": "Nucléique bénin",
+        "en": "Benign nucleic"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Il s'agit du dieu chargé d'administrer les Galaxies du Nord, le quadrant boréal de l'Univers 7 et de superviser les dieux des planètes de ce secteur (comme c'est le cas de Kami sur Terre).",
+        "en": "He is the god in charge of administering the Northern Galaxies, the northern quadrant of Universe 7 and supervising the gods of the planets of that sector (as is the case with Kami on Earth)."
+      },
+      "image": "https://dragonball-api.com/characters/Kaio_del_Norte.webp",
+      "affiliation": {
+        "fr": "Autre",
+        "en": "Other"
+      }
+    },
+    {
+      "id": 64,
+      "name": {
+        "fr": "Androïde 18",
+        "en": "Android 18"
+      },
+      "ki": "280,000,000",
+      "maxKi": "300,000,000",
+      "race": {
+        "fr": "Androïde",
+        "en": "Android"
+      },
+      "gender": {
+        "fr": "Féminin",
+        "en": "Female"
+      },
+      "description": {
+        "fr": "Elle est la sœur jumelle de l'Androïde Numéro 17 et une 'androïde' créée à partir d'une base humaine par le Dr Gero avec le seul but de détruire Goku.",
+        "en": "She is the twin sister of Android Number 17 and an 'android' created from a human base by Dr. Gero with the sole purpose of destroying Goku."
+      },
+      "image": "https://dragonball-api.com/characters/Androide_18_Artwork.webp",
+      "affiliation": {
+        "fr": "Guerrier Z",
+        "en": "Z Fighter"
+      }
+    },
+    {
+      "id": 65,
+      "name": {
+        "fr": "Gogeta",
+        "en": "Gogeta"
+      },
+      "ki": "250 Billion",
+      "maxKi": "15 septillion",
+      "race": {
+        "fr": "Saiyan",
+        "en": "Saiyan"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Gogeta est la fusion résultante de Son Goku et Vegeta, lorsqu'ils réalisent correctement la Danse de Fusion pour affronter Broly. Sa voix est une voix double qui contient les voix de Goku et Vegeta. Avec le pouvoir tout-puissant des deux, avec la ruse et la perspicacité de Vegeta, et l'habileté prodige des arts martiaux de Goku, c'est l'un des guerriers les plus redoutables à défier dans un combat.",
+        "en": "Gogeta is the resulting fusion of Son Goku and Vegeta, when they correctly perform the Fusion Dance to face Broly. His voice is a dual voice that contains the voices of Goku and Vegeta. Along with the almighty power of the two, with the cunning and perspicacity of Vegeta, and the prodigious martial arts skill of Goku, he is one of the most fearsome warriors to challenge to a fight."
+      },
+      "image": "https://dragonball-api.com/transformaciones/gogeta.webp",
+      "affiliation": {
+        "fr": "Guerrier Z",
+        "en": "Z Fighter"
+      }
+    },
+    {
+      "id": 66,
+      "name": {
+        "fr": "Vegetto",
+        "en": "Vegetto"
+      },
+      "ki": "180 Billion",
+      "maxKi": "10.8 Septillion",
+      "race": {
+        "fr": "Saiyan",
+        "en": "Saiyan"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Vegetto est le personnage le plus fort dans le manga original et l'un des personnages les plus puissants de toute la série en général. Son pouvoir est le résultat du pouvoir maximum combiné de Goku et Vegeta, multiplié plusieurs fois sa force, étant l'une des fusions les plus puissantes de la franchise.",
+        "en": "Vegetto is the strongest character within the original manga and one of the most powerful characters in the entire series in general. His power is the result of the maximum combined power of Goku and Vegeta, multiplied several times his strength, being one of the most powerful fusions within the franchise."
+      },
+      "image": "https://dragonball-api.com/transformaciones/Vegetto.webp",
+      "affiliation": {
+        "fr": "Guerrier Z",
+        "en": "Z Fighter"
+      }
+    },
+    {
+      "id": 67,
+      "name": {
+        "fr": "Janemba",
+        "en": "Janemba"
+      },
+      "ki": "15 Billion",
+      "maxKi": "75 Billion",
+      "race": {
+        "fr": "Mal",
+        "en": "Evil"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Janemba est un démon de pure malveillance et d'un grand pouvoir maléfique. Créé à partir des actions d'un adolescent ogre nommé Psyche Oni, qui était responsable de surveiller la machine purificatrice d'âmes, qui explose comme conséquence du manque de soin de l'ogre, les âmes malveillantes finissent par utiliser comme hôte son corps, créant ainsi ce démon.",
+        "en": "Janemba is a demon of pure evil and great evil power. Created from the actions of a teenage ogre named Psyche Oni, who was responsible for watching over the soul purifying machine, which explodes as a consequence of the ogre's lack of care, the evil souls end up using his body as a host, thus creating this demon."
+      },
+      "image": "https://dragonball-api.com/transformaciones/Janemba_artwork_SDBH.webp",
+      "affiliation": {
+        "fr": "Autre",
+        "en": "Other"
+      }
+    },
+    {
+      "id": 68,
+      "name": {
+        "fr": "Broly",
+        "en": "Broly"
+      },
+      "ki": "7 quadrillion",
+      "maxKi": "11.2 Septillion",
+      "race": {
+        "fr": "Saiyan",
+        "en": "Saiyan"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Broly est un Saiyan qui possède un pouvoir gigantesque et incontrôlable, qui se manifeste dans toute son ampleur lorsqu'il se transforme en Super Saiyan Légendaire. Même lorsqu'il était à peine un bébé, son niveau de puissance atteignait des chiffres immenses qui provoquaient l'étonnement et l'inquiétude parmi les siens.",
+        "en": "Broly is a Saiyan who possesses a gigantic and uncontrollable power, which manifests in all its magnitude when he becomes the Legendary Super Saiyan. Even when he was barely a baby his power level reached immense figures that caused astonishment and concern among his race."
+      },
+      "image": "https://dragonball-api.com/transformaciones/Broly_DBS_Base.webp",
+      "affiliation": {
+        "fr": "Autre",
+        "en": "Other"
+      }
+    },
+    {
+      "id": 69,
+      "name": {
+        "fr": "Kaio du Sud",
+        "en": "South Kaio"
+      },
+      "ki": "unknown",
+      "maxKi": "unknown",
+      "race": {
+        "fr": "Nucléique bénin",
+        "en": "Benign nucleic"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Le Kaio du Sud est la seule référence que nous avons des autres dieux Kaiō dans le manga, au-delà du Kaiō Sama Nord car c'est le seul Kaiō, avec le Kaio du Nord, à apparaître dans le manga, et l'un des quatre qui apparaissent dans l'anime, avec le Grand Kaio.",
+        "en": "The South Kaio is the only reference we have of the other Kaiō gods in the manga, beyond the North Kaiō Sama since he is the only Kaiō, along with the North Kaio, to appear in the manga, and one of the four that appear in the anime, along with the Grand Kaio."
+      },
+      "image": "https://dragonball-api.com/characters/Kaio_del_sur_cuerpo_completo.webp",
+      "affiliation": {
+        "fr": "Autre",
+        "en": "Other"
+      }
+    },
+    {
+      "id": 70,
+      "name": {
+        "fr": "Kaio de l'Est",
+        "en": "East Kaio"
+      },
+      "ki": "unknown",
+      "maxKi": "unknown",
+      "race": {
+        "fr": "Nucléique bénin",
+        "en": "Benign nucleic"
+      },
+      "gender": {
+        "fr": "Féminin",
+        "en": "Female"
+      },
+      "description": {
+        "fr": "La Kaiō de l'Est est une Kaio qui n'apparaît que dans l'anime. Elle aime les défis et d'entraîner dur ses disciples, qui se distinguent par être des guerriers très rapides, l'exemple le plus clair étant Chapuchai.",
+        "en": "The East Kaiō is a Kaio that only appears in the anime. She likes challenges and training her disciples hard, who stand out for being very fast warriors, the clearest example being Chapuchai."
+      },
+      "image": "https://dragonball-api.com/characters/kaio del este.webp",
+      "affiliation": {
+        "fr": "Autre",
+        "en": "Other"
+      }
+    },
+    {
+      "id": 71,
+      "name": {
+        "fr": "Kaio de l'Ouest",
+        "en": "West Kaio"
+      },
+      "ki": "unknown",
+      "maxKi": "unknown",
+      "race": {
+        "fr": "Nucléique bénin",
+        "en": "Benign nucleic"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Le Kaio de l'Ouest est le rival du Kaio du Nord. Et comme son nom l'indique, il contrôle la galaxie de l'Ouest.",
+        "en": "The West Kaio is the rival of the North Kaio. And as his name says, he controls the western galaxy."
+      },
+      "image": "https://dragonball-api.com/characters/Kaio del oeste.webp",
+      "affiliation": {
+        "fr": "Autre",
+        "en": "Other"
+      }
+    },
+    {
+      "id": 72,
+      "name": {
+        "fr": "Grand Kaio",
+        "en": "Grand Kaio"
+      },
+      "ki": "unknown",
+      "maxKi": "unknown",
+      "race": {
+        "fr": "Nucléique bénin",
+        "en": "Benign nucleic"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Le Grand Kaio est le Kaio le plus important de l'Autre Monde et c'est le Dieu qui s'occupe d'administrer les autres Kaiō pour qu'ils s'occupent de leurs secteurs de la Galaxie. Son apparence est celle d'un vieil homme avec une longue barbe très grisonnante, remarquée par des lunettes sombres qu'il ne retire jamais dans la série. Il dispose de sa propre planète, la Planète du Grand Kaio, sur laquelle la gravité est 10 fois supérieure à celle de la planète Terre.",
+        "en": "The Grand Kaio is the most important Kaio of the Other World and he is the God who takes care of administering the other Kaiō so that they take care of whose sectors of the Galaxy. His appearance is that of an old man with a long and very graying beard, remarked by dark glasses that he never takes off in the series. He has his own planet, the Planet of the Grand Kaio, on which gravity is 10 times greater than that of planet Earth."
+      },
+      "image": "https://dragonball-api.com/characters/Gran_kaio_sama12.webp",
+      "affiliation": {
+        "fr": "Autre",
+        "en": "Other"
+      }
+    },
+    {
+      "id": 73,
+      "name": {
+        "fr": "Kaio-shin de l'Est",
+        "en": "East Kaioshin"
+      },
+      "ki": "unknown",
+      "maxKi": "unknown",
+      "race": {
+        "fr": "Nucléique",
+        "en": "Nucleic"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "C'est l'un des Kaio-shin, les dieux de la création qui se chargent de créer la vie dans tout l'Univers 7 et de le protéger des menaces suprêmes. Auparavant, il s'occupait de protéger la zone est de l'univers, car après la mort des autres Kaio-shin aux mains de Majin-Boo, il est devenu le Kaio-shin principal de l'Univers 7.",
+        "en": "He is one of the Kaioshin, the gods of creation who take care of creating life in the entire Universe 7 and protecting it from supreme threats. Previously he used to take care of protecting the east zone of the universe, since after the death of the other Kaioshin at the hands of Majin-Boo, he became the main Kaioshin of Universe 7."
+      },
+      "image": "https://dragonball-api.com/characters/Kaio-shin_del_este_Artwork.webp",
+      "affiliation": {
+        "fr": "Autre",
+        "en": "Other"
+      }
+    },
+    {
+      "id": 74,
+      "name": {
+        "fr": "Kaio-shin du Nord",
+        "en": "North Kaioshin"
+      },
+      "ki": "unknown",
+      "maxKi": "unknown",
+      "race": {
+        "fr": "Nucléique",
+        "en": "Nucleic"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Le Kaiō-shin du Nord est un autre des Kaiō-shin qui a vécu avec le reste des Kaio-shin et Dai Kaio-shin il y a 5 millions d'années, et qui a combattu contre Majin Boo.",
+        "en": "The North Kaiō-shin is another of the Kaiō-shin who lived together with the rest of the Kaio-shin and Dai Kaio-shin 5 million years ago, and who fought against Majin Boo."
+      },
+      "image": "https://dragonball-api.com/characters/Kaio-shin del norte.webp",
+      "affiliation": {
+        "fr": "Autre",
+        "en": "Other"
+      }
+    },
+    {
+      "id": 75,
+      "name": {
+        "fr": "Kaio-shin du Sud",
+        "en": "South Kaioshin"
+      },
+      "ki": "unknown",
+      "maxKi": "unknown",
+      "race": {
+        "fr": "Nucléique",
+        "en": "Nucleic"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Le Kaio-shin du Sud était le souverain du quadrant sud de l'univers et était le plus puissant parmi les Kaio-shin.",
+        "en": "The South Kaio-shin was the ruler of the southern quadrant of the universe and was the most powerful among the Kaio-shin."
+      },
+      "image": "https://dragonball-api.com/characters/Kaio-shin_del_Sur_Dokkan.webp",
+      "affiliation": {
+        "fr": "Autre",
+        "en": "Other"
+      }
+    },
+    {
+      "id": 76,
+      "name": {
+        "fr": "Kaio-shin de l'Ouest",
+        "en": "West Kaioshin"
+      },
+      "ki": "unknown",
+      "maxKi": "unknown",
+      "race": {
+        "fr": "Nucléique bénin",
+        "en": "Benign nucleic"
+      },
+      "gender": {
+        "fr": "Féminin",
+        "en": "Female"
+      },
+      "description": {
+        "fr": "La Kaiō-shin de l'Ouest est une Kaio-shin, qui a vécu avec ses compagnons, fut la première à mourir dans la terrible bataille livrée contre Majin Boo il y a 5 millions d'années.",
+        "en": "The West Kaiō-shin is a Kaioshin, who lived with her companions, was the first to die in the terrible battle fought against Majin Boo 5 million years ago."
+      },
+      "image": "https://dragonball-api.com/characters/Kaio-shin_del_Oeste_Dokkan.webp",
+      "affiliation": {
+        "fr": "Autre",
+        "en": "Other"
+      }
+    },
+    {
+      "id": 77,
+      "name": {
+        "fr": "Grand Kaio-shin",
+        "en": "Grand Kaioshin"
+      },
+      "ki": "unknown",
+      "maxKi": "unknown",
+      "race": {
+        "fr": "Nucléique bénin",
+        "en": "Benign nucleic"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Le Grand Kaio-shin, connu également sous le nom de Sagrado Kaiosama en Amérique hispanique, était le Kaio-shin principal de l'Univers 7 et superviseur des autres Kaio-shin du même univers. Après avoir été absorbé par Majin Boo, le Grand Kaio-shin de l'Univers 7 est devenu la facette la plus dominante dans Boo Gordo, vivant actuellement encore dans son corps à travers son esprit.",
+        "en": "The Grand Kaio-shin, also known as Sagrado Kaiosama in Latin America, was the main Kaio-shin of Universe 7 and supervisor of the other Kaio-shin of the same universe. After being absorbed by Majin Boo, the Grand Kaio-shin of Universe 7 became the most dominant facet in Fat Boo, still currently living within his body through his spirit."
+      },
+      "image": "https://dragonball-api.com/characters/Gran_Kaio-shin_Artwork.webp",
+      "affiliation": {
+        "fr": "Autre",
+        "en": "Other"
+      }
+    },
+    {
+      "id": 78,
+      "name": {
+        "fr": "Kibito",
+        "en": "Kibito"
+      },
+      "ki": "unknown",
+      "maxKi": "unknown",
+      "race": {
+        "fr": "Nucléique",
+        "en": "Nucleic"
+      },
+      "gender": {
+        "fr": "Masculin",
+        "en": "Male"
+      },
+      "description": {
+        "fr": "Kibito est l'assistant et garde du corps du Kaio-shin de l'Est. C'est un combattant expert et avec certains pouvoirs curatifs et magiques comme correspond à sa fonction. Sa technique la plus connue est le Kai-Kai.",
+        "en": "Kibito is the assistant and bodyguard of the East Kaioshin. He is an expert combatant and with certain healing and magical powers as corresponds to his function. His most known technique is the Kai-Kai."
+      },
+      "image": "https://dragonball-api.com/characters/Kibito_Artwork.webp",
+      "affiliation": {
+        "fr": "Autre",
+        "en": "Other"
+      }
+    }
+  ],
+  "meta": {
+    "totalItems": 58,
+    "itemCount": 58,
+    "itemsPerPage": 100,
+    "totalPages": 1,
+    "currentPage": 1
+  },
+  "links": {
+    "first": "https://dragonball-api.com/api/characters?limit=100",
+    "previous": "",
+    "next": "",
+    "last": "https://dragonball-api.com/api/characters?page=1&limit=100"
+  }
+}
